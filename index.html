@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Particle Constellation | Interactive Generative Art</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ Particle Constellation</h1>
+            <p class="subtitle">Move your cursor to interact with the particles</p>
+        </header>
+        
+        <canvas id="constellation"></canvas>
+        
+        <div class="controls">
+            <div class="control-group">
+                <label for="particleCount">Particles</label>
+                <input type="range" id="particleCount" min="30" max="150" value="80">
+                <span id="particleCountValue">80</span>
+            </div>
+            <div class="control-group">
+                <label for="connectionDistance">Connection Range</label>
+                <input type="range" id="connectionDistance" min="50" max="200" value="120">
+                <span id="connectionDistanceValue">120</span>
+            </div>
+            <div class="control-group">
+                <label for="speed">Speed</label>
+                <input type="range" id="speed" min="0.5" max="3" step="0.1" value="1">
+                <span id="speedValue">1x</span>
+            </div>
+            <div class="control-group">
+                <label>Color Theme</label>
+                <div class="color-buttons">
+                    <button class="color-btn active" data-theme="cyber" style="background: linear-gradient(135deg, #00f5ff, #7c3aed);"></button>
+                    <button class="color-btn" data-theme="sunset" style="background: linear-gradient(135deg, #f59e0b, #ef4444);"></button>
+                    <button class="color-btn" data-theme="ocean" style="background: linear-gradient(135deg, #06b6d4, #3b82f6);"></button>
+                    <button class="color-btn" data-theme="forest" style="background: linear-gradient(135deg, #22c55e, #10b981);"></button>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Built with ❤️ | <a href="https://github.com/BenLirio/particle-constellation" target="_blank">View on GitHub</a></p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
